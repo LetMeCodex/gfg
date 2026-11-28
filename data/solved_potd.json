@@ -1,6 +1,6 @@
 {
-  "total_solved": 86,
-  "current_streak": 86,
+  "total_solved": 87,
+  "current_streak": 87,
   "solved_dates": [
     "2026-09-04",
     "2026-09-05",
@@ -87,7 +87,8 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
   ],
   "history": [
     {
@@ -692,6 +693,13 @@
       "slug": "path-exists",
       "difficulty": "Easy",
       "time": "2026-11-27 22:43:30"
+    },
+    {
+      "date": "2026-11-29",
+      "problem_name": "Minimum Edges Between Two Vertices",
+      "slug": "minimum-number-of-edges-between-two-vertices",
+      "difficulty": "Easy",
+      "time": "2026-11-28 21:45:45"
     }
   ]
 }
